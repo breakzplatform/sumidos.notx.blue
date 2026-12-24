@@ -5,6 +5,10 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- The build checks vendored design-system CSS for drift.
+
 ### Changed
 
 - Renamed to sumidos.notx.blue (Portuguese); crickets.notx.blue is the English

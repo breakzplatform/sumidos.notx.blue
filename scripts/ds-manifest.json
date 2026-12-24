@@ -1,0 +1,58 @@
+{
+  "_comment": "To update, run: node <esquilos>/joseli-to-ds/tools/ds-check.mjs update <app-root> (add --dir <app-relative DS dir> for the first update).",
+  "dir": "src/ds",
+  "files": {
+    "src/ds/base.css": {
+      "source": "tokens/base.css",
+      "sha256": "bd898691e52d8cfa8b25b8cb3a3b922d6ffff8377c3100ad0be4cbf47cff4002"
+    },
+    "src/ds/borders.css": {
+      "source": "tokens/borders.css",
+      "sha256": "a4043c51f2999ee1bcb83764c4d6892c541cc9679b530c6d5b49f089ad56b2ef"
+    },
+    "src/ds/colors.css": {
+      "source": "tokens/colors.css",
+      "sha256": "e412220ac9909f1de824e3eaf16dda4af6f19a1b63fc313c92422a7858132b19"
+    },
+    "src/ds/dark.css": {
+      "source": "tokens/dark.css",
+      "sha256": "277d0e7a2c87ff1c2a2e6b770ea132fce58d47de448a9c3c85638e04fb13f555"
+    },
+    "src/ds/fonts.css": {
+      "source": "tokens/fonts.css",
+      "sha256": "92cfbdee20a9548a048bd12a3620f2e28cf676bc04f879e43fc81f3aa8da237d"
+    },
+    "src/ds/halftone.css": {
+      "source": "tokens/halftone.css",
+      "sha256": "4619a285d17f0b75e687aa8e88240a74f2d09931943e1e1c093098673021e13c"
+    },
+    "src/ds/neo.css": {
+      "source": "tokens/neo.css",
+      "sha256": "95752509d3cb59ada360d0bd1bffa12cbed592d45941577ead41ff51b986d7e2"
+    },
+    "src/ds/spacing.css": {
+      "source": "tokens/spacing.css",
+      "sha256": "ea3c4c0b40cecdd64e097bbaa0180feeba3071be910b51a5d5ac34b826096946"
+    },
+    "src/ds/tailwind/components.css": {
+      "source": "tailwind/components.css",
+      "sha256": "107ed044305f6fdc906833f9bf72cd01d1edd37f985763c0e9745d3355eb1208"
+    },
+    "src/ds/tailwind/notx.css": {
+      "source": "tailwind/notx.css",
+      "sha256": "63392201df743fbbf3b7bb9c9f0560207fd909cf6fc00a3f896135ab15ddbfec"
+    },
+    "src/ds/tailwind/theme.css": {
+      "source": "tailwind/theme.css",
+      "sha256": "02a54ac128f5327d24c391d4d8b59f9f1d876fd575e2895c9a4934203f8f3970"
+    },
+    "src/ds/terminal.css": {
+      "source": "tokens/terminal.css",
+      "sha256": "4c7d3b466af19a848f998700fd2edd9635ea44645b218632942fba395415400d"
+    },
+    "src/ds/typography.css": {
+      "source": "tokens/typography.css",
+      "sha256": "b503500faebcb513ed8fe6b47c87cfe77b4c3b340946851108c302b86287f394"
+    }
+  }
+}

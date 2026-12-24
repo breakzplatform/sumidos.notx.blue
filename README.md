@@ -56,6 +56,10 @@ npm test
 npm run build
 ```
 
+`npm run ds:check` verifies the vendored CSS in `src/ds/` against
+`scripts/ds-manifest.json`. The build runs this check. To refresh the copies,
+run the update command in the manifest from a checkout of esquilos.
+
 `npm run dev` also serves fixed states for screenshots, with made-up
 accounts and no requests: `?fixture=loading`, `?fixture=results`,
 `?fixture=confirm`, plus `&theme=dark|terminal` and `&lang=en|pt-BR`. The

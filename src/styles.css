@@ -1,8 +1,8 @@
 /* sumidos.notx.blue, on the joseli.to design system ("retícula") with
-   Tailwind CSS v4. src/ds/ holds verbatim copies of the system: the tokens
-   (the same files print.notx.blue keeps in scripts/ds/tokens) and, under
-   tailwind/, the bridge, the generic component utilities and the notx.blue
-   family layer. Layout, spacing and the family pieces live in the markup as
+   Tailwind CSS v4. src/ds/ holds verbatim copies tracked in
+   scripts/ds-manifest.json: the tokens and, under tailwind/, the bridge,
+   the generic component utilities and the notx.blue family layer.
+   Layout, spacing and the family pieces live in the markup as
    utilities; this file only holds what is specific to this screen.
 
    No preflight: tokens/base.css is the reset, and preflight would change the
