@@ -1,13 +1,31 @@
-sumidos.notx.blue
+sumidos.notx.blue, find Bluesky accounts that stopped posting and unfollow them
 Copyright (C) 2026 Joselito <eu@joseli.to>
 
 This program is free software: you can redistribute it and/or modify it
-under the terms of the GNU General Public License as published by the Free
-Software Foundation, version 3 of the License only (GPL-3.0-only).
+under the terms of the GNU General Public License version 3 as published
+by the Free Software Foundation (see LICENSE), with the additional terms
+below.
 
-This program is distributed in the hope that it will be useful, but WITHOUT
-ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or
-FITNESS FOR A PARTICULAR PURPOSE. See the LICENSE file for details.
+This program is distributed in the hope that it will be useful, but
+WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY
+or FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License
+for more details.
+
+Additional terms under section 7 of the GNU GPL version 3:
+
+a) Attribution (section 7(b)). Every copy and every modified version must
+   keep this NOTICE file and the copyright notices in the source, and any
+   user interface that lists credits, an "about" screen or a store listing
+   must credit the original author as "Based on sumidos.notx.blue by Joselito".
+
+b) Modified versions (section 7(c)). A modified version must be marked as
+   different from the original: it must use a different name and a
+   different icon, and must not present itself as sumidos.notx.blue or as made or
+   endorsed by the original author.
+
+c) Trademarks (section 7(e)). This license grants no right to use the
+   name "sumidos.notx.blue" or its logo and icons, except to describe truthfully
+   where the program came from.
 
 The design tokens in src/ds/ are a snapshot of the joseli.to design system
 used across the notx.blue sites. The CMU fonts they reference are served
